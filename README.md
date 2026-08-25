@@ -1,16 +1,11 @@
-## Hi there 👋
+# Olá, eu sou José!
+### Sobre mim
+ 
+- Jovem aspirante a desenvolvedor front-end, formado no curso técnico de Programação de Jogos Digitais, busco me especializar nas linguagens de programação para a area de atuação front-end, como *HTML*, *CSS* e *javascript*.
+- Atualmente cursando Analise e Desenvolvimento de Sistemas na Cruzeiro do Sul virtual.
 
-<!--
-**joseparaujo/joseparaujo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Habilidades
+- HTML
+- PYTHON
+- JAVASCRIPT
+- C#
